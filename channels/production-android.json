@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "channel": "production-android",
-  "version": "1.0.6-ota.production-android.r000314.nv1.0.1.db2",
-  "url": "https://github.com/towkirahmedrony/porokh-ota/releases/download/ota-production-android-r000314/porokh-production-android-1.0.6-r000314.zip.enc",
-  "checksum": "86671a081ed17fc2c4a32465040cbc3ffdb28e587ace22d5d8db38c4215b0ad4faa8864c3677d02f085982d9010936babf1e5e7fa49e5e01ebeef9243b635885b9531a11c016edeeb1a665532c5fa003c47a02c59a5feafee42fcfac978ec946a8a989772d68610ce01b8a98f308e1039d191b82185041d61b1b64f3e2354034611e6b63953af337c417d48007b00da25ed8a9954b2dfcc57538746e82f4d0b2c5f7503077bcb2aa89c5623c705bb29d0cba1215d396f4818099655c2920c3cbb672d01a082e694f88fbebc5152941bb255ba4953eda7936bcda7cb6d684554d6398701a19da6eb9472ac6e709f518e39e825a3074e02d126ea6f6cfdcb6f8bc",
-  "sessionKey": "uusjDR5Ul7pWzcWIGHR+KA==:W40JAKJCdqpendT1oWhPHomxEeSZRLB9alhqNacvDGB6u5dXFpl/XFhvQTcj3bZjzm3HXk+twUCifYtJF787wJsglS9kILAKyyZPr8GrVp6sDpFJ+TlIORL0MkYmrroqlxyKKj5Mb5R+6EDvsVKo8YptKrgIKVT0DmiSOXBbJ2+D4yhAhTf9rdayUTMxyq0ZvyTHaE9b6gCI09XdavcdzvxDq9i8kZtCzDqyeUJTjLQz64FWvlMegNVgspOq4znXJpF0dv64Ui6+lEV6NBCFSMOLZ8IuvKMtoLBIZYuYz4oLqOlDYtqsDPuBRbLtsWTrveXLW81vkj3bJgSiTaA3vg==",
+  "version": "1.0.6-ota.production-android.r000315.nv1.0.1.db2",
+  "url": "https://github.com/towkirahmedrony/porokh-ota/releases/download/ota-production-android-r000315/porokh-production-android-1.0.6-r000315.zip.enc",
+  "checksum": "207b687079bf81d749db1d25ea07c88d4c25e937ed08e7bb686199c5d52e12c415b30ce3e7e1c4616e196e2b4041d7b031e44010d39390d54d8b3f06d0e000e427f878b63ae59ec39c00762f8e728695fd29d80f2a88260738efe810e71772c179a07e7a5bb9bbcc03db56d9c8384c367d3c6639fb4b3ab856deef60a621cb86cb9c0b8092a10219bfbfcedb55987d6f9e4b99a2391e675ce157711a7e82bfd51744305ede7df5a4e11534b83c9d378709d4c7ecf95651c933a6ac919561e66ea06413c9fa08822851b1e932421068d072bf4af5e51f267ba1fe6294550722ac5ae61063b1048c598af5cd25f6caafbcde6082e29e6714c08f897427153c9662",
+  "sessionKey": "T42OGbwUIHh1Bp9TFodB0A==:MsKcRabyv+PeVGJJ/P182q1c5Xo1/75yW8hVBKyybe7gN/jfMyTQam3x/kHOIuaJKzKjNYXpGLHxHvPlzSDyYntFCe9OmTLObw9lr07fEG8YJZfF5bhesfWnoBL2j6N/c/Y1yHG2KlvJ7Ed1mNb8gNib8qq0kPA7mULB9aHKlkMWSnWF9eUfiufwsef0AM12ha53VX8jG81Uxok3XRC6pdoNMeGjMlMvGCbk/XAS9Kqjh4bKCzv/Kc6G0Gmf55I6p1UDg604UBXJLYDdwOusyRpN0OQNnL/ObV4HDMKHS0hEDIxZKsSIUYC1c1A4EeMy/GE/uoqSeSYAzqyQgE1i/Q==",
   "minNativeVersion": "1.0.1",
   "requiredSchemaVersion": 2,
-  "revision": 314,
-  "generation": 80,
-  "publishedAt": "2026-12-28T07:22:12.734Z",
-  "notes": "Git 4ccab8a",
-  "signature": "88QCYePP9LC+FN9IjuM0uMxuIj2HjvhN5ZlSy3rJlX9l++BwUMChfbLz7+Ai9Zyh9iQEFcejlvCvxMHbG69IDw=="
+  "revision": 315,
+  "generation": 81,
+  "publishedAt": "2026-12-28T07:36:09.634Z",
+  "notes": "Git 7cd7407",
+  "signature": "JLxCcxbNKT9KFCuDD92jLa6lOKYAF7yJh7bpjTgKHdF/qt7deWksGOF8uV1vjf2cxdlxruGLKAamRtWLmy1OAQ=="
 }
